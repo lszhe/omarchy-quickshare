@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "local.quickshare",
+  "name": "Quick Share",
+  "version": "1.0.0",
+  "author": "local",
+  "description": "Native Omarchy Quick Share file transfer, background service, visibility & discovery name controls.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Quick Share",
+    "description": "Send and receive files over Quick Share without external apps.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalSec": 3
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 2,
+        "max": 60,
+        "step": 1,
+        "defaultValue": 3
+      }
+    ]
+  }
+}

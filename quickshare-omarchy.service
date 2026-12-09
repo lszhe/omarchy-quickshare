@@ -1,0 +1,13 @@
+[Unit]
+Description=Omarchy Native Quick Share Daemon (C/OpenSSL)
+After=network-online.target avahi-daemon.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.config/omarchy/plugins/local.quickshare/quickshare-daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
